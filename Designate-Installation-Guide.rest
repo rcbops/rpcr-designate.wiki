@@ -18,11 +18,8 @@ This document is intended for Rackspace deployment and support engineers
 who need to install, configure, and operate OpenStack designate in
 RPC and RPCR environments.
 
-.. toctree::
-   :maxdepth: 2
-
-   ../../common/common-front.rst
-   overview.rst
+`overview.rst`_
+   .. _overview.rst
    prepare-installation.rst
    configure-dns-server-pool.rst
    deploy-designate.rst
